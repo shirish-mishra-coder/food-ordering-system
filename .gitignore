@@ -1,0 +1,10 @@
+# IntelliJ IDEA project files
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Build outputs (Adjust based on your build tool)
+target/
+build/
